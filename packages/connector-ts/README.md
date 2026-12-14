@@ -214,7 +214,7 @@ class MailMessage extends SlotRecord {
 }
 ```
 
-Values are written as the operation contract writes them: text for `text` and `enum`, `"5 km"` for a `quantity`, RFC 3339 / RFC 9557 text for times.
+Values are written as the operation contract writes them: text for `text` and `enum`, `{ value: "5", unit: "km" }` for a `quantity`, RFC 3339 / RFC 9557 text for times.
 
 ### 4. Set up the SDK and write
 

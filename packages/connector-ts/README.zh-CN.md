@@ -214,7 +214,7 @@ class MailMessage extends SlotRecord {
 }
 ```
 
-取值按操作契约的写法：`text` 与 `enum` 写文本，`quantity` 写 `"5 km"`，时间写 RFC 3339 / RFC 9557 文本。
+取值按操作契约的写法：`text` 与 `enum` 写文本，`quantity` 写 `{ value: "5", unit: "km" }`，时间写 RFC 3339 / RFC 9557 文本。
 
 ### 4. 设置 SDK 并写入
 
